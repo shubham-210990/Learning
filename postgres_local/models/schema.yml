@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+    - name: customer_raw
+      schema: stg
+      description: customers raw data
+
+      tables:
+        - name: customers
+
+models:
+  - name: customers
+
+    config:
+      materialized: view
+      alias: transformed_customers
